@@ -8,13 +8,13 @@
     },
     "football_data_squads": {
       "matched": 519,
-      "total": 675,
-      "match_rate": 0.769
+      "total": 677,
+      "match_rate": 0.767
     },
     "transfermarkt": {
-      "matched": 594,
-      "total": 675,
-      "match_rate": 0.88,
+      "matched": 595,
+      "total": 677,
+      "match_rate": 0.879,
       "matched_by_birth_date": 151,
       "file": "/home/runner/work/PL-Scouting-ML-Platform/PL-Scouting-ML-Platform/data/external/transfermarkt_pl.csv"
     },
@@ -22,74 +22,74 @@
     "injuries": {
       "players_with_injuries": 396,
       "injury_records_unmatched": 0,
-      "total": 675
+      "total": 677
     },
     "api_football_injuries": {
       "budget_remaining_at_start": 60,
-      "stopped_early": "stopped after repeated API errors: sidelined {'player': 70100}: {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}",
+      "stopped_early": "stopped after repeated API errors: sidelined {'player': 19329}: {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}",
       "teams_found": 20,
       "teams_total": 20,
       "squad_players": 628,
-      "matched_to_api_football": 511,
-      "match_rate": 0.757,
-      "histories_loaded": 310,
-      "histories_pending": 201,
+      "matched_to_api_football": 512,
+      "match_rate": 0.756,
+      "histories_loaded": 319,
+      "histories_pending": 193,
       "newest_injury_end": "2026-07-20",
       "record_types": [
-        "injury: Knock x416",
-        "injury: Knee Injury x221",
-        "injury: Hamstring x215",
-        "injury: Thigh Injury x192",
-        "excluded: Illness x145",
-        "injury: Groin Injury x144",
-        "injury: Ankle Injury x121",
-        "injury: Ankle/Foot Injury x118",
-        "injury: Muscle Injury x100",
-        "injury: Calf Injury x76",
-        "injury: Back Injury x56",
-        "injury: Foot Injury x54",
-        "injury: Virus x51",
+        "injury: Knock x428",
+        "injury: Knee Injury x229",
+        "injury: Hamstring x219",
+        "injury: Thigh Injury x195",
+        "excluded: Illness x148",
+        "injury: Groin Injury x146",
+        "injury: Ankle Injury x123",
+        "injury: Ankle/Foot Injury x122",
+        "injury: Muscle Injury x102",
+        "injury: Calf Injury x82",
+        "injury: Back Injury x57",
+        "injury: Foot Injury x55",
+        "injury: Virus x52",
         "injury: Unknown x42",
-        "injury: Shoulder Injury x40",
-        "injury: Head Injury x28",
-        "injury: Calf/Shin Injury x26",
-        "excluded: Red Card x22",
+        "injury: Shoulder Injury x41",
+        "injury: Calf/Shin Injury x31",
+        "injury: Head Injury x30",
+        "excluded: Red Card x23",
         "injury: Hip/Thigh Injury x20",
         "excluded: Yellow Cards x19",
         "injury: Concussion x17",
         "injury: ACL Knee Injury x17",
+        "injury: Hip Injury x16",
         "injury: Injury x15",
-        "injury: Hip Injury x15",
-        "injury: Leg Injury x13"
+        "injury: Leg Injury x14"
       ],
-      "budget_remaining_at_end": 50,
-      "staleness_warning": "newest injury record ends 2026-07-20, over 120 days before 2026-12-01: the plan or source may not include recent injuries"
+      "budget_remaining_at_end": 40,
+      "staleness_warning": "newest injury record ends 2026-07-20, over 120 days before 2026-12-03: the plan or source may not include recent injuries"
     },
     "roles": {
       "model": "/home/runner/work/PL-Scouting-ML-Platform/PL-Scouting-ML-Platform/models/roles.joblib",
       "k": 4,
       "features": "ict",
-      "assigned": 286
+      "assigned": 294
     }
   },
   "warnings": [
-    "API-Football injuries: stopped after repeated API errors: sidelined {'player': 70100}: {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}",
-    "API-Football injuries: newest injury record ends 2026-07-20, over 120 days before 2026-12-01: the plan or source may not include recent injuries",
-    "API-Football injuries: 201 matched players still waiting for their history (they use the availability proxy until loaded)"
+    "API-Football injuries: stopped after repeated API errors: sidelined {'player': 19329}: {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}",
+    "API-Football injuries: newest injury record ends 2026-07-20, over 120 days before 2026-12-03: the plan or source may not include recent injuries",
+    "API-Football injuries: 193 matched players still waiting for their history (they use the availability proxy until loaded)"
   ],
-  "generated_at": "2026-12-01T23:55:42+00:00",
-  "reference_date": "2026-12-01",
-  "n_players": 675,
+  "generated_at": "2026-12-03T05:04:33+00:00",
+  "reference_date": "2026-12-03",
+  "n_players": 677,
   "by_position": {
     "MID": 301,
-    "DEF": 219,
+    "DEF": 220,
     "FWD": 79,
-    "GK": 76
+    "GK": 77
   },
   "coverage": {
-    "birth_date": 0.993,
-    "contract_end": 0.624,
-    "market_value_eur_m": 0.841,
+    "birth_date": 0.991,
+    "contract_end": 0.623,
+    "market_value_eur_m": 0.839,
     "club_position": 1.0,
     "status": 1.0
   }

@@ -64,6 +64,7 @@ fpl:234,Nathan Patterson,Everton,football_data_squads
 fpl:235,Adam Aznou,Everton,football_data_squads
 fpl:248,Norberto Bercique Gomes Betuncal,Everton,football_data_squads
 fpl:654,Braiden Graham,Everton,football_data_squads
+fpl:676,George Pickford,Everton,football_data_squads
 fpl:252,Alfie McNally,Fulham,football_data_squads
 fpl:268,Josh King,Fulham,football_data_squads
 fpl:610,Luc De Fougerolles,Fulham,football_data_squads
@@ -155,6 +156,7 @@ fpl:546,Simon Adingra,Sunderland,football_data_squads
 fpl:651,Juan Angulo,Sunderland,football_data_squads
 fpl:668,Tymur Tutierov,Sunderland,football_data_squads
 fpl:675,Tom Proctor,Sunderland,football_data_squads
+fpl:677,Jenson Jones,Sunderland,football_data_squads
 fpl:607,Luka Lynch,Aston Villa,transfermarkt
 fpl:630,Taylor Harwood-Bellis,Aston Villa,transfermarkt
 fpl:566,António João Pereira de Albuquerque Tavares da Silva,Bournemouth,transfermarkt
@@ -186,6 +188,7 @@ fpl:197,Norman Bassette,Coventry City,transfermarkt
 fpl:584,Gustavo Hamer,Coventry City,transfermarkt
 fpl:225,Christantus Uche,Crystal Palace,transfermarkt
 fpl:247,Hayden Hackney,Everton,transfermarkt
+fpl:676,George Pickford,Everton,transfermarkt
 fpl:610,Luc De Fougerolles,Fulham,transfermarkt
 fpl:626,Macaulay Zepa,Fulham,transfermarkt
 fpl:674,Dino Kaiser,Fulham,transfermarkt
@@ -308,6 +311,7 @@ fpl:234,Nathan Patterson,Everton,api_football
 fpl:235,Adam Aznou,Everton,api_football
 fpl:243,Carlos Alcaraz Durán,Everton,api_football
 fpl:248,Norberto Bercique Gomes Betuncal,Everton,api_football
+fpl:676,George Pickford,Everton,api_football
 fpl:252,Alfie McNally,Fulham,api_football
 fpl:268,Josh King,Fulham,api_football
 fpl:610,Luc De Fougerolles,Fulham,api_football
